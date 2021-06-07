@@ -44,15 +44,12 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 
 ## Compile and Run
 
-1. Edit POM.xml
-Add the following property in pom.xml. Make sure you use the fully qualified class name (i.e. with package name) which contains the main method.
-
-2. Run Command
-Now from the terminal, trigger the following command:
-
-`mvn clean compile exec:java`
-
-3. Also you can build producer and consumer Maven projects with your IDE.
+IntelliJ IDEA
+1. Open IntelliJ IDEA and select File > Open....
+2. Choose one of the sample project directories (not the category folder) and click OK.
+3. Select File > Project Structure... and ensure that the Project SDK and language level are set to use Java 11
+4. Run/debug configration > Build And Run > Choose Application
+5. double-click the run task under Tasks > application to run the app.
 
 _NOTE:_ You should use IntelliJ IDEA IDE for usability and latency.
 _NOTE:_ You should review [Build And Run Java Project With Maven](https://www.dev2qa.com/build-and-run-java-project-with-maven/)
