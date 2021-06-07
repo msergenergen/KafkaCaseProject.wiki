@@ -16,9 +16,10 @@ You can add _Dependencies_ on this site.
 ## Dependencies
 * Spring Boot
 * Spring Kafka
+
 You can generate the project with above choices.
 
-## Kafka Installition
+## Kafka Installation
 
 You can download from [Kafka Download](https://kafka.apache.org/downloads).
 
@@ -30,7 +31,15 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 
 * In server file: `log.dirs=c:/kafka/kafka-logs`
 * In zookeeper file: `dataDir=c:/kafka/zookeeper-data`
+
+##Compile and Run
+
 ## Project Schema
+You can produce messages from Producer and you can consume messages from Consumer.
+### Producer Messages
+* Sensor1 X1,X1, BearingAngles1 according to (targetX,targetY)
+* Sensor1 X2,X2, BearingAngles2 according to (targetX,targetY)
+
 ![Schema](https://i.ibb.co/gRq7hVk/Drawio-1-1.png)
 
 ## Console Commands 
