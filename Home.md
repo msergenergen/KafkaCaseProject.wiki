@@ -20,8 +20,10 @@ You can add _Dependencies_ on this site.
 You can generate the project with above choices.
 
 ## Project Schema
-![Kafka](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Overview_of_Apache_Kafka.svg/1280px-Overview_of_Apache_Kafka.svg.png)
+
 You will Apache Kafka between applications. Apache Kafka is a framework implementation of a software bus using stream-processing. It is an open-source software platform developed by the Apache Software Foundation written in Scala and Java. The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds. Kafka can connect to external systems (for data import/export) via Kafka Connect and provides Kafka Streams, a Java stream processing library. Kafka uses a binary TCP-based protocol that is optimized for efficiency and relies on a "message set" abstraction that naturally groups messages together to reduce the overhead of the network roundtrip. This "leads to larger network packets, larger sequential disk operations, contiguous memory blocks [...] which allows Kafka to turn a bursty stream of random message writes into linear writes." 
+
+![Kafka](https://blog.scottlogic.com/dnicholas/assets/messaging-kafka-architecture.jpeg)
 
 You can produce messages from Producer and you can consume messages from Consumer.
 
