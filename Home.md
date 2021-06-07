@@ -32,10 +32,22 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 * In server file: `log.dirs=c:/kafka/kafka-logs`
 * In zookeeper file: `dataDir=c:/kafka/zookeeper-data`
 
-##Compile and Run
+## Compile and Run
+
+1. Edit POM.xml
+Add the following property in pom.xml. Make sure you use the fully qualified class name (i.e. with package name) which contains the main method.
+
+2. Run Command
+Now from the terminal, trigger the following command:
+
+`mvn clean compile exec:java`
+
+Also you can build producer and consumer Maven projects with your IDE.
+_NOTE:_ You should use IntelliJ IDEA IDE for usability and latency.
 
 ## Project Schema
 You can produce messages from Producer and you can consume messages from Consumer.
+
 ### Producer Messages
 * Sensor1 X1,X1, BearingAngles1 according to (targetX,targetY)
 * Sensor1 X2,X2, BearingAngles2 according to (targetX,targetY)
