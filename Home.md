@@ -58,6 +58,11 @@ _NOTE:_ You should review [Build And Run Java Project With Maven](https://www.de
 * Sensor1 X1,X1, BearingAngles1 according to (targetX,targetY)
 * Sensor1 X2,X2, BearingAngles2 according to (targetX,targetY)
 
+These coordinates will get value between (-x,+x)->(-500,+500), (-y,+y)->(-500,+500)  randomly, because one of requirements equals to 1000x1000.
+
+According to random coordinates this producer will calculate Bearing Angles.
+
+
 ![Schema](https://i.ibb.co/gRq7hVk/Drawio-1-1.png)
 
 ## Console Commands 
@@ -103,7 +108,8 @@ The program will generate 3 points randomly in producer.
 * Sensor 2 Coordinates
 * Target Coordinates
 
-You can calculate bearing angle between these coordinates with this equation. 
+You can calculate bearing angle between these coordinates with this equation.
+ 
 ![Find the latitude and longitude](https://www.programmersought.com/images/640/862d1fde90d8f461a8de88a123ab46b8.png)
 
 ## Calculation Algorithm for Target Point Coordinates
