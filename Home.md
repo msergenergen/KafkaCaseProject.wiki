@@ -121,4 +121,4 @@ If you give 2 points coordinates and bearing angles according to (targetX,target
 
 ## Example Output
 
-![Result]("https://i.ibb.co/HCSbbpc/1-1.png)
+![Result](https://i.ibb.co/HCSbbpc/1-1.png)
