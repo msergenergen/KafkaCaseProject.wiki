@@ -1,7 +1,7 @@
 # Kafka Project wiki!
 This Project covers how to use Spring Boot with Spring Kafka to Publish JSON/String message to a Kafka topic.
 
-Firstly, you can generate Maven project from [Spring Initializr](https://start.spring.io/) easliy. This site generate all need base file.
+Firstly, you can easily create Maven project from [Spring Initializr](https://start.spring.io/) easliy. This site creates all the essential files needed.
 
 ## Versions and Project Properties
 * Project: Maven
@@ -21,13 +21,11 @@ You can generate the project with above choices.
 
 ## Project Schema
 
-You will Apache Kafka between applications. Apache Kafka is a framework implementation of a software bus using stream-processing. It is an open-source software platform developed by the Apache Software Foundation written in Scala and Java. The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds. Kafka can connect to external systems (for data import/export) via Kafka Connect and provides Kafka Streams, a Java stream processing library. Kafka uses a binary TCP-based protocol that is optimized for efficiency and relies on a "message set" abstraction that naturally groups messages together to reduce the overhead of the network roundtrip. This "leads to larger network packets, larger sequential disk operations, contiguous memory blocks [...] which allows Kafka to turn a bursty stream of random message writes into linear writes." 
+You will use Apache Kafka between applications. Apache Kafka is a framework implementation of a software bus using stream-processing. It is an open-source software platform developed by the Apache Software Foundation written in Scala and Java. The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds. Kafka can connect to external systems (for data import/export) via Kafka Connect and provides Kafka Streams, a Java stream processing library. Kafka uses a binary TCP-based protocol that is optimized for efficiency and relies on a "message set" abstraction that naturally groups messages together to reduce the overhead of the network roundtrip. This "leads to larger network packets, larger sequential disk operations, contiguous memory blocks [...] which allows Kafka to turn a bursty stream of random message writes into linear writes." 
 
 ![Kafka](https://blog.scottlogic.com/dnicholas/assets/messaging-kafka-architecture.jpeg)
 
 You can produce messages from Producer and you can consume messages from Consumer.
-
-
 
 ## Kafka Installation
 
@@ -44,9 +42,11 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 
 ## Compile and Run
 
+You can pull this repo with Git and you can use file. 
+
 IntelliJ IDEA
 1. Open IntelliJ IDEA and select File > Open....
-2. Choose one of the sample project directories (not the category folder) and click OK.
+2. Choose one of the Consumer and Producer project directories (not the category folder) and click OK.
 3. Select File > Project Structure... and ensure that the Project SDK and language level are set to use Java 11
 4. Run/debug configration > Build And Run > Choose Application
 5. double-click the run task under Tasks > application to run the app.
