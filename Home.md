@@ -1,6 +1,7 @@
 # Kafka Project wiki!
+This Project covers how to use Spring Boot with Spring Kafka to Publish JSON/String message to a Kafka topic.
 
-Firstly, you can generate Maven project from [Spring Initializr](https://start.spring.io/) easliy. 
+Firstly, you can generate Maven project from [Spring Initializr](https://start.spring.io/) easliy. This site generate all need base file.
 
 ## Versions and Project Properties
 * Project: Maven
@@ -17,7 +18,6 @@ You can add _Dependencies_ on this site.
 * Spring Kafka
 You can generate the project with above choices.
 
-
 ## Kafka Installition
 
 You can download from [Kafka Download](https://kafka.apache.org/downloads).
@@ -30,7 +30,50 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 
 * In server file: `log.dirs=c:/kafka/kafka-logs`
 * In zookeeper file: `dataDir=c:/kafka/zookeeper-data`
+## Project Schema
+![Schema](https://i.ibb.co/FWgCt0p/Drawio-1.png)
+
+## Console Commands 
+###  Start Zookeeper
+- `bin/zookeeper-server-start.sh config/zookeeper.properties`
+
+###  Start Kafka Server
+- `bin/kafka-server-start.sh config/server.properties`
+
+###  List Topics
+- `bin/kafka-topics.sh --list --zookeeper localhost:2181`
+
+###  Create Kafka Topic
+- `bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic Location_json`
+
+###  Consume from the Kafka Topic via Console
+- `bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic Location_json --from-beginning`
+
+### Produce from the Kafka Topic via Console
+- `bin/kafka-console-producer.sh --broker-list localhost:9092 --topic Location_json`
+
+_NOTE:_ If you want to use Kafka on Windows 10, you must use like below command.
+
+`.\bin\windows\kafka-topics.bat` instead of `bin/kafka-topics.sh`
+## Topics
+1. Location (String Message)
+2. Location_json (Sensor sensor)
+
+## Example JSON
+
+`{"name1":"1","positionX1":5,"positionY1":-1,"bearingAngle1":315,"name2":"2","positionX2":-5,"positionY2":1,"bearingAngle2":45}`
+
+_Expectation Result: (-1,5)_
+
 ## Calculation Algorithm for Bearing Angles
+The program will generate 3 points randomly in producer. 
+* Sensor 1 Location
+* Sensor 2 Coordinates
+* Target Coordinates
+
+You can calculate bearing angle between these coordinates with this equation. 
+![Find the latitude and longitude](https://www.programmersought.com/images/640/862d1fde90d8f461a8de88a123ab46b8.png)
+
 ## Calculation Algorithm for Target Point Coordinates
 If you give 2 points coordinates and bearing angles according to (targetX,targetY), you can calculate (targetX,targetY) according to below equation. We know m = tan(90-ß). ß is on of Bearing Angle. As a result of equations, we have two unknown two equation. If you solve this equation, you can get targetX and targetY easily.   
 ![Slope](https://quizizz.com/media/resource/gs/quizizz-media/quizzes/99e87d0b-6c47-41a2-ba1b-b2a594b8f645)
@@ -38,5 +81,12 @@ If you give 2 points coordinates and bearing angles according to (targetX,target
 ## Troubleshooting
 1. * org.apache.kafka.common.errors.SerializationException: Error deserializing key/value for partition. You must add default constractor in model/Sensor.java
 
-
-
+## Sources
+1. [Apache Kafka Documentation](https://kafka.apache.org/documentation/)
+2. [Apache Kafka Repository](https://github.com/apache/kafka)
+3. [Consumer Example ](https://github.com/TechPrimers/spring-boot-kafka-consumer-example)
+4. [Producer Example](https://github.com/TechPrimers/spring-boot-kafka-producer-example)
+5. [Apache Kafka Nedir?](https://www.youtube.com/watch?v=ZphPT3r6fnU)
+6. [Bearing from one coordinate to another](https://stackoverflow.com/questions/9457988/bearing-from-one-coordinate-to-another)
+7. [Apache Kafka Nedir?](https://youtu.be/ccmb4uZOSp4)
+8. [Simple Way to Implement Kafka with Java ](https://www.opencodez.com/java/using-apache-kafka-java.htm)
