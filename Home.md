@@ -19,6 +19,9 @@ You can add _Dependencies_ on this site.
 
 You can generate the project with above choices.
 
+## Project Schema
+You will Apache Kafka between applications. You can produce messages from Producer and you can consume messages from Consumer.
+
 ## Kafka Installation
 
 You can download from [Kafka Download](https://kafka.apache.org/downloads).
@@ -42,11 +45,10 @@ Now from the terminal, trigger the following command:
 
 `mvn clean compile exec:java`
 
-Also you can build producer and consumer Maven projects with your IDE.
-_NOTE:_ You should use IntelliJ IDEA IDE for usability and latency.
+3. Also you can build producer and consumer Maven projects with your IDE.
 
-## Project Schema
-You can produce messages from Producer and you can consume messages from Consumer.
+_NOTE:_ You should use IntelliJ IDEA IDE for usability and latency.
+_NOTE:_ You should review [Build And Run Java Project With Maven](https://www.dev2qa.com/build-and-run-java-project-with-maven/)
 
 ### Producer Messages
 * Sensor1 X1,X1, BearingAngles1 according to (targetX,targetY)
@@ -55,6 +57,11 @@ You can produce messages from Producer and you can consume messages from Consume
 ![Schema](https://i.ibb.co/gRq7hVk/Drawio-1-1.png)
 
 ## Console Commands 
+
+If you want to test Consumer or Producer from terminal, you can use below commands.
+
+_NOTE: _ You must be attention for BOOTSTRAP_SERVERS_CONFIG, "127.0.0.1:9092", PORT NUMBERS and TOPIC names.
+
 ###  Start Zookeeper
 - `bin/zookeeper-server-start.sh config/zookeeper.properties`
 
@@ -111,3 +118,7 @@ If you give 2 points coordinates and bearing angles according to (targetX,target
 6. [Bearing from one coordinate to another](https://stackoverflow.com/questions/9457988/bearing-from-one-coordinate-to-another)
 7. [Apache Kafka Nedir?](https://youtu.be/ccmb4uZOSp4)
 8. [Simple Way to Implement Kafka with Java ](https://www.opencodez.com/java/using-apache-kafka-java.htm)
+
+## Example Output
+
+![Result](img src="https://i.ibb.co/HCSbbpc/1-1.png)
