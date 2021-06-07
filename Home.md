@@ -113,7 +113,7 @@ You can calculate bearing angle between these coordinates with this equation.
 ![Find the latitude and longitude](https://www.programmersought.com/images/640/862d1fde90d8f461a8de88a123ab46b8.png)
 
 ## Calculation Algorithm for Target Point Coordinates
-If you give 2 points coordinates and bearing angles according to (targetX,targetY), you can calculate (targetX,targetY) according to below equation. We know m = tan(90-ß). ß is on of Bearing Angle. As a result of equations, we have two unknown two equation. If you solve this equation, you can get targetX and targetY easily.   
+If you give 2 points coordinates and bearing angles according to (targetX,targetY), you can calculate (targetX,targetY) according to below equation. We know m = tan(90-ß). ß is Bearing Angle. As a result of equations, we have got two unknown and two equation. If you solve these equations, you can get targetX and targetY easily. The program will process this code.
 ![Slope](https://quizizz.com/media/resource/gs/quizizz-media/quizzes/99e87d0b-6c47-41a2-ba1b-b2a594b8f645)
 
 ## Troubleshooting
