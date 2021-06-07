@@ -31,7 +31,7 @@ C:\kafka\config\server.properties and C:\kafka\config\zookeeper.properties files
 * In server file: `log.dirs=c:/kafka/kafka-logs`
 * In zookeeper file: `dataDir=c:/kafka/zookeeper-data`
 ## Project Schema
-![Schema](https://i.ibb.co/FWgCt0p/Drawio-1.png)
+![Schema](https://i.ibb.co/gRq7hVk/Drawio-1-1.png)
 
 ## Console Commands 
 ###  Start Zookeeper
