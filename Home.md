@@ -15,7 +15,7 @@ You can add _Dependencies_ on this site.
 
 ## Dependencies
 * Spring Boot
-* Spring Kafka
+* Apache Kafka
 
 You can generate the project with above choices.
 
