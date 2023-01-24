@@ -1,7 +1,7 @@
 # Kafka Project wiki!
 This Project covers how to use Spring Boot with Spring Kafka to Publish JSON/String message to a Kafka topic.
 
-Firstly, you can easily create Maven project from [Spring Initializr](https://start.spring.io/) easliy. This site creates all the essential files needed.
+Firstly, you can easily create Maven project from [Spring Initializer](https://start.spring.io/) easliy. This site creates all the essential files needed.
 
 ## Versions and Project Properties
 * Project: Maven
